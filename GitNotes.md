@@ -11,6 +11,11 @@
 The [Nvie approach](http://nvie.com/posts/a-successful-git-branching-model/) will be used once a usable version is produced. Until then feature branches will be based on master.
 
 ## Git commands
+### Copying files from other branches
+    git checkout $branchname file
+[src](https://stackoverflow.com/a/307872)
+**Files added staged** Should probably be reset before commit to avoid merge conflicts.
+
 ### Finishing with a branch
 
     git checkout master
