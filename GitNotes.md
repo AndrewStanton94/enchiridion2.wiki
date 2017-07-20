@@ -20,14 +20,14 @@ The [Nvie approach](http://nvie.com/posts/a-successful-git-branching-model/) wil
     git rebase -i master
     git checkout master
     git merge $branch
-    [src](https://stackoverflow.com/a/29048781)
+[src](https://stackoverflow.com/a/29048781)
 
 This ensures both branches are up to date.
 Applies changes on work branch then adds this to master.
 
     git branch -d $branch
     git push origin --delete $branch
-    [src](https://stackoverflow.com/a/2003515)
+[src](https://stackoverflow.com/a/2003515)
 
 Deletes the branch locally and remotely
 
