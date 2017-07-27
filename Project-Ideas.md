@@ -1,4 +1,4 @@
-#Plugins & uses
+# Plugins & uses
 
 ## 3D models / games
 Investigate the use of Three.js based animations
@@ -35,6 +35,13 @@ How to implement?
 + Permanent system
 + Ad-Hoc part time
 
-#Other improvements
+## Chat systems
+Fragment based
+Supporting fragments or supported by fragments
+
+# Other improvements
 ## Security audit
 ## Usability study
+## Organisation requirements
+## Payment system
+## Working on new platforms
