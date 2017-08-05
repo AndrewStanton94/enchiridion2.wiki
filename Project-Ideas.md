@@ -43,9 +43,9 @@ Supporting fragments or supported by fragments
 + Synchronisation
 + Comments and annotations
 + Animations & effects.
-    Plugin tags added to transclusion?
-    Suggest based on content?
-        E.g. Current documents are frozen [icy blue sheen] and brittle [shatter animation]
+    Plugin tags added to transclusion?  
+    Suggest based on content?  
+        E.g. Current documents are frozen *[icy blue sheen]* and brittle *[shatter animation]*
 
 # Other improvements
 ## Security audit
