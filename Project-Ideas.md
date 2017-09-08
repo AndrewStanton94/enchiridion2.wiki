@@ -26,6 +26,21 @@ Tools to help with data analysis?
 
 Could these requirements be useful beyond education? Is there a more general form? Could it be refined for particular groups.
 
+## Admin & bureaucracy
+Improving clarity and usefulness of documents. E.g. [this health and safety article](http://www.port.ac.uk/departments/services/humanresources/healthandsafety/downloads/filetodownload,197114,en.pdf)
++ **Parts of tables are duplicated**
+    Comprehension lost as the tables all seem the same.
+    Show the differences between levels (responsibilities gained / lost)
+        Student: ...
+        Part time staff: Student ... + new ...
+    Help users understand what higher and lower levels expect to get / give.
++ **Mapping titles to people**
+    Once I know what people in certain roles do. Who has those roles? (Superiors able to attach notes for their underlings)
+    Management could use this info to monitor the distribution of these roles.
++ **Compliance**
+    With read info boss can know if people have read the info they should
+    See paths / order taken through the info
+
 ## Domain specific datatypes
 
 ## Distributed system analysis
